@@ -1,0 +1,14 @@
+def order(s):
+    
+    if s == "":
+        return ""
+    
+    else:
+        words = s.split(" ")
+        result = [None] * len(words)
+
+        for w in words:
+            idx = [int(c) for c in w if c.isnumeric()][0] - 1
+            result[idx] = w
+
+        return " ".join(result)
