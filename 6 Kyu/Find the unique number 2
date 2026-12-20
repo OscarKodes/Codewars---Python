@@ -1,0 +1,1 @@
+find_uniq = lambda l: [c for c in set(l) if l.count(c) == 1][0]
